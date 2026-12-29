@@ -1,0 +1,18 @@
+# local tools, environments and generated data
+.venv/
+tools/*
+!tools/.gitkeep
+download/
+work/
+scheduled-maps/
+*.map
+*.pbf
+*.osm
+*.osm.pbf
+*.zip
+__pycache__/
+*.pyc
+
+# optional test output
+tests/out/
+*.class
